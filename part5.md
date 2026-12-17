@@ -116,4 +116,5 @@ Spring MVCの処理の流れ
 5. Modelが業務処理を実行し、結果を返す。
 6. ControllerがModelのデータをViewに渡す。
 7. ViewがHTMLなどを生成し、ブラウザに表示する。
+
 ※Spring MVCでは、Modelは必ずしも単一のクラスを指すわけではありません。実際の開発ではController、Service、Repositoryなどに処理を分けて構成することも一般的です。
