@@ -14,5 +14,5 @@ public class ToDo {
 	private String todo;
 	private String detail;
 	private LocalDateTime createdAt;
-	private LocalDateTime updateAt;
+	private LocalDateTime updatedAt;
 }
